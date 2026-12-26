@@ -1,5 +1,7 @@
 /* Font Configuration */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+/* Apply custom font and smooth scrolling globally */
 body {
     font-family: 'Poppins', sans-serif;
     scroll-behavior: smooth;
@@ -15,6 +17,7 @@ body {
     background-color: #1f2937; /* Fallback background color */
 }
 
+/* Background Image and Dark/Blue Overlay */
 .hero-bg::before {
     content: '';
     position: absolute;
@@ -22,14 +25,16 @@ body {
     right: 0;
     bottom: 0;
     left: 0;
-    /* Using the relative path for Netlify deployment */
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.7), rgba(37, 99, 235, 0.4)), url('./assets/top-rated-adult-martial-arts-new-jersey.jpg');
+    /* This path assumes 'styles.css' and the 'assets' folder are 
+     * both in the same root directory as 'index.html'. 
+     */
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.7), rgba(37, 99, 235, 0.4)), url('assets/images/top-rated-adult-martial-arts-new-jersey.jpg');
     background-size: cover;
     background-position: center;
     z-index: 1;
 }
 
-/* Hours List Custom Styling for structure */
+/* Hours List Custom Styling for structure and dot leaders */
 .hours-list li {
     padding: 4px 0;
     border-bottom: 1px dotted #d1d5db; /* gray-300 */
